@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Pensiunea Alex - A highly-rated guesthouse in Timișoara, Romania. Enjoy comfortable rooms, free Wi-Fi, free parking, and excellent hospitality. Rating: 4.9/5">
+    <meta name="keywords" content="Pensiunea Alex, Timișoara hotel, guesthouse Timișoara, accommodation Romania, Ronaț">
+    <title>Pensiunea Alex - Your Comfortable Stay in Timișoara | 4.9★ Rated</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/flag-icon-css/6.6.6/css/flag-icons.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <h2>Pensiunea Alex</h2>
+                <div class="rating-badge">
+                    <i class="fas fa-star"></i> 4.9
+                </div>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link" data-translate="nav-home">Home</a></li>
+                <li><a href="#about" class="nav-link" data-translate="nav-about">About</a></li>
+                <li><a href="#rooms" class="nav-link" data-translate="nav-rooms">Rooms</a></li>
+                <li><a href="#gallery" class="nav-link" data-translate="nav-gallery">Gallery</a></li>
+                <li><a href="#location" class="nav-link" data-translate="nav-location">Location</a></li>
+                <li><a href="#reviews" class="nav-link" data-translate="nav-reviews">Reviews</a></li>
+                <li><a href="#contact" class="nav-link" data-translate="nav-contact">Contact</a></li>
+                <li>
+                    <div class="language-switcher">
+                        <button class="lang-btn active" data-lang="en">
+                            <span class="fi fi-gb"></span> EN
+                        </button>
+                        <button class="lang-btn" data-lang="ro">
+                            <span class="fi fi-ro"></span> RO
+                        </button>
+                    </div>
+                </li>
+                <li><a href="tel:+40786542002" class="btn btn-primary btn-small" data-translate="btn-call">Call Now</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="container">
+                <h1 class="hero-title" data-translate="hero-title">Welcome to Pensiunea Alex</h1>
+                <p class="hero-subtitle" data-translate="hero-subtitle">Your Comfortable Home Away from Home in Timișoara</p>
+                <div class="hero-features">
+                    <div class="hero-feature">
+                        <i class="fas fa-star"></i>
+                        <span data-translate="hero-rating">4.9/5 Rating</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-wifi"></i>
+                        <span data-translate="hero-wifi">Free Wi-Fi</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-parking"></i>
+                        <span data-translate="hero-parking">Free Parking</span>
+                    </div>
+                    <div class="hero-feature">
+                        <i class="fas fa-snowflake"></i>
+                        <span data-translate="hero-ac">Air Conditioning</span>
+                    </div>
+                </div>
+                <div class="hero-cta">
+                    <a href="tel:+40786542002" class="btn btn-primary btn-large">
+                        <i class="fas fa-phone"></i> <span data-translate="btn-call-book">Call to Book</span>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary btn-large">
+                        <i class="fas fa-calendar-check"></i> <span data-translate="btn-check-availability">Check Availability</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="about-title">About Pensiunea Alex</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle" data-translate="about-subtitle">Comfort, Quality, and Guest-Focused Hospitality</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <p class="lead" data-translate="about-intro">Pensiunea Alex offers a peaceful retreat in the Ronaț neighborhood of Timișoara, combining comfort with convenient city access. Whether you're traveling for business, leisure, or a romantic getaway, our guesthouse provides everything you need for a relaxing stay.</p>
+                    
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-home"></i>
+                            </div>
+                            <div class="highlight-text">
+                                <h3 data-translate="about-comfort-title">Comfortable Accommodation</h3>
+                                <p data-translate="about-comfort-desc">Clean, well-appointed rooms designed with your comfort in mind. Each room features air conditioning and modern amenities.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="highlight-text">
+                                <h3 data-translate="about-location-title">Quiet Location</h3>
+                                <p data-translate="about-location-desc">Located in the peaceful Ronaț area, our guesthouse offers a tranquil environment while remaining easily accessible to Timișoara's attractions.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="highlight-item">
+                            <div class="highlight-icon">
+                                <i class="fas fa-heart"></i>
+                            </div>
+                            <div class="highlight-text">
+                                <h3 data-translate="about-service-title">Guest-Focused Service</h3>
+                                <p data-translate="about-service-desc">Our highly-rated service (4.9/5) reflects our commitment to making every guest feel welcome and cared for during their stay.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms & Amenities Section -->
+    <section class="rooms section bg-light" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="rooms-title">Rooms & Amenities</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle" data-translate="rooms-subtitle">Everything You Need for a Comfortable Stay</p>
+            </div>
+            
+            <div class="rooms-intro">
+                <p data-translate="rooms-intro">Our rooms at Pensiunea Alex are designed to provide maximum comfort and convenience. Each accommodation features modern amenities and thoughtful touches to make your stay memorable.</p>
+            </div>
+
+            <div class="amenities-grid">
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3 data-translate="amenity-wifi-title">Free Wi-Fi</h3>
+                    <p data-translate="amenity-wifi-desc">Stay connected with complimentary high-speed internet throughout the property.</p>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-parking"></i>
+                    </div>
+                    <h3 data-translate="amenity-parking-title">Free Parking</h3>
+                    <p data-translate="amenity-parking-desc">Convenient on-site parking available at no additional cost for all guests.</p>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-snowflake"></i>
+                    </div>
+                    <h3 data-translate="amenity-ac-title">Air Conditioning</h3>
+                    <p data-translate="amenity-ac-desc">Climate-controlled rooms ensure comfort in every season.</p>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-bed"></i>
+                    </div>
+                    <h3 data-translate="amenity-beds-title">Comfortable Beds</h3>
+                    <p data-translate="amenity-beds-desc">Quality bedding and mattresses for a restful night's sleep.</p>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-tv"></i>
+                    </div>
+                    <h3 data-translate="amenity-furnishing-title">Modern Furnishing</h3>
+                    <p data-translate="amenity-furnishing-desc">Each room is equipped with contemporary furniture and amenities.</p>
+                </div>
+
+                <div class="amenity-card">
+                    <div class="amenity-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3 data-translate="amenity-safety-title">Safe & Secure</h3>
+                    <p data-translate="amenity-safety-desc">Your safety and security are our top priorities.</p>
+                </div>
+            </div>
+
+            <div class="availability-cta">
+                <p data-translate="cta-ready">Ready to book your stay?</p>
+                <a href="tel:+40786542002" class="btn btn-primary">
+                    <i class="fas fa-phone"></i> <span data-translate="btn-call-availability">Call for Availability & Rates</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery section" id="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="gallery-title">Gallery</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle" data-translate="gallery-subtitle">Take a Look at Our Guesthouse</p>
+            </div>
+
+            <div class="gallery-categories">
+                <button class="gallery-btn active" data-category="all" data-translate="gallery-all">All</button>
+                <button class="gallery-btn" data-category="rooms" data-translate="gallery-rooms">Rooms</button>
+                <button class="gallery-btn" data-category="exterior" data-translate="gallery-exterior">Exterior</button>
+                <button class="gallery-btn" data-category="dining" data-translate="gallery-dining">Food & Drink</button>
+            </div>
+
+            <div class="gallery-grid">
+                <!-- Placeholder gallery items -->
+                <div class="gallery-item" data-category="rooms">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-bed"></i>
+                        <p>Room Photo</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-bed"></i>
+                        <p>Room Photo</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-building"></i>
+                        <p>Exterior Photo</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="exterior">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-building"></i>
+                        <p>Exterior Photo</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="dining">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-utensils"></i>
+                        <p>Dining Photo</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="rooms">
+                    <div class="gallery-placeholder">
+                        <i class="fas fa-bed"></i>
+                        <p>Room Photo</p>
+                    </div>
+                </div>
+            </div>
+
+            <p class="gallery-note" data-translate="gallery-note">Add your own photos to showcase your beautiful property!</p>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location section bg-light" id="location">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="location-title">Location</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle" data-translate="location-subtitle">Find Us in Timișoara</p>
+            </div>
+
+            <div class="location-content">
+                <div class="location-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-map-marker-alt"></i> <span data-translate="location-address-title">Address</span></h3>
+                        <p>Strada Locotenent Ovidiu Balea Nr. 3A<br>
+                        300620, Timișoara<br>
+                        Ronaț, Romania</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><i class="fas fa-location-dot"></i> <span data-translate="location-neighborhood-title">Neighborhood</span></h3>
+                        <p><strong>Ronaț</strong></p>
+                        <p data-translate="location-rating">Location Rating: 3.0 – Good for visitors</p>
+                        <p class="plus-code">Plus Code: Q58Q+3W Timișoara</p>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><i class="fas fa-directions"></i> <span data-translate="location-getting-title">Getting Here</span></h3>
+                        <p data-translate="location-getting-desc">Our guesthouse is conveniently located in the Ronaț neighborhood, offering a quiet setting with easy access to Timișoara's city center and main attractions.</p>
+                        <a href="https://www.google.com/maps/dir//Pensiunea+Alex,+Strada+Locotenent+Ovidiu+Balea+Nr.+3A,+Timișoara+300620,+Romania/@45.76523829999999,21.189842499999997" target="_blank" class="btn btn-secondary">
+                            <i class="fas fa-route"></i> <span data-translate="btn-directions">Get Directions</span>
+                        </a>
+                    </div>
+
+                    <div class="info-card">
+                        <h3><i class="fas fa-phone"></i> <span data-translate="location-contact-title">Contact</span></h3>
+                        <p data-translate="location-contact-desc">Have questions about reaching us?</p>
+                        <a href="tel:+40786542002" class="phone-link">+40 786 542 002</a>
+                    </div>
+                </div>
+
+                <div class="location-map" id="locationMap">
+                    <div class="map-overlay" id="mapOverlay">
+                        <div class="map-overlay-message">
+                            <i class="fas fa-map-marked-alt"></i> Click to interact with map
+                        </div>
+                    </div>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2783.296975276546!2d21.189842499999997!3d45.76523829999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x474567f0ca6697c9%3A0x48dc32b94a27e2bb!2sPensiunea%20Alex!5e0!3m2!1sen!2sro!4v1770055922395!5m2!1sen!2sro" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews section" id="reviews">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="reviews-title">Guest Reviews</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle" data-translate="reviews-subtitle">Hear What Our Guests Say</p>
+            </div>
+
+            <div class="reviews-summary">
+                <div class="rating-display">
+                    <div class="rating-number">4.9</div>
+                    <div class="rating-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="rating-text" data-translate="reviews-excellent">Excellent</p>
+                    <p class="rating-count" data-translate="reviews-count">Based on 9 Google Reviews</p>
+                </div>
+
+                <div class="rating-message">
+                    <h3 data-translate="reviews-summary-title">Consistently Excellent Service</h3>
+                    <p data-translate="reviews-summary-desc">Our guests consistently rate us highly for cleanliness, comfort, hospitality, and value. We're proud to maintain a 4.9 out of 5 rating and work hard every day to ensure every guest has an exceptional experience.</p>
+                </div>
+            </div>
+
+            <div class="reviews-highlights">
+                <div class="review-highlight">
+                    <i class="fas fa-quote-left"></i>
+                    <h4 data-translate="review-clean-title">Clean & Comfortable</h4>
+                    <p data-translate="review-clean-desc">Guests appreciate our spotless rooms and comfortable accommodations.</p>
+                </div>
+                <div class="review-highlight">
+                    <i class="fas fa-quote-left"></i>
+                    <h4 data-translate="review-location-title">Great Location</h4>
+                    <p data-translate="review-location-desc">The quiet Ronaț neighborhood with convenient city access is a favorite.</p>
+                </div>
+                <div class="review-highlight">
+                    <i class="fas fa-quote-left"></i>
+                    <h4 data-translate="review-service-title">Friendly Service</h4>
+                    <p data-translate="review-service-desc">Our warm hospitality and attentive service receive consistent praise.</p>
+                </div>
+                <div class="review-highlight">
+                    <i class="fas fa-quote-left"></i>
+                    <h4 data-translate="review-value-title">Excellent Value</h4>
+                    <p data-translate="review-value-desc">Guests love the quality amenities and service at competitive rates.</p>
+                </div>
+            </div>
+
+            <div class="reviews-cta">
+                <p data-translate="reviews-cta-text">Ready to experience the Pensiunea Alex difference?</p>
+                <a href="tel:+40786542002" class="btn btn-primary">
+                    <i class="fas fa-calendar-check"></i> <span data-translate="btn-book-today">Book Your Stay Today</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section bg-light" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="contact-title">Contact Us</h2>
+                <div class="section-divider"></div>
+                <p class="section-subtitle" data-translate="contact-subtitle">We're Here to Help</p>
+            </div>
+
+            <div class="contact-content">
+                <div class="contact-info-section">
+                    <h3 data-translate="contact-header">Get in Touch</h3>
+                    <p class="contact-intro" data-translate="contact-intro">Whether you have questions about availability, rates, or special requests, we're happy to assist you. Contact us directly to book your stay or learn more about Pensiunea Alex.</p>
+
+                    <div class="contact-methods">
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4 data-translate="contact-phone-title">Phone</h4>
+                                <a href="tel:+40786542002">+40 786 542 002</a>
+                                <p data-translate="contact-phone-desc">Call us for bookings and inquiries</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4 data-translate="contact-address-title">Address</h4>
+                                <p>Strada Locotenent Ovidiu Balea Nr. 3A<br>
+                                300620, Timișoara, Romania</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="method-info">
+                                <h4 data-translate="contact-checkin-title">Check-in / Check-out</h4>
+                                <p data-translate="contact-checkin-desc">Contact us to confirm availability<br>and discuss check-in times</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="booking-notice">
+                        <i class="fas fa-info-circle"></i>
+                        <p><strong data-translate="contact-direct-title">Direct Booking:</strong> <span data-translate="contact-direct-desc">For the best rates and availability, please call us directly at</span> <a href="tel:+40786542002">+40 786 542 002</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Pensiunea Alex</h3>
+                    <p data-translate="footer-tagline">Your comfortable home away from home in Timișoara</p>
+                    <div class="footer-rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <span data-translate="footer-rating">4.9/5 Rating</span>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-translate="footer-links-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="#home" data-translate="nav-home">Home</a></li>
+                        <li><a href="#about" data-translate="nav-about">About</a></li>
+                        <li><a href="#rooms" data-translate="nav-rooms">Rooms</a></li>
+                        <li><a href="#location" data-translate="nav-location">Location</a></li>
+                        <li><a href="#reviews" data-translate="nav-reviews">Reviews</a></li>
+                        <li><a href="#contact" data-translate="nav-contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-translate="footer-contact-title">Contact Info</h4>
+                    <ul class="footer-contact">
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+40786542002">+40 786 542 002</a>
+                        </li>
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Str. Lt. Ovidiu Balea 3A<br>Timișoara, Romania</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h4 data-translate="footer-amenities-title">Amenities</h4>
+                    <ul class="footer-amenities">
+                        <li><i class="fas fa-wifi"></i> <span data-translate="hero-wifi">Free Wi-Fi</span></li>
+                        <li><i class="fas fa-parking"></i> <span data-translate="hero-parking">Free Parking</span></li>
+                        <li><i class="fas fa-snowflake"></i> <span data-translate="hero-ac">Air Conditioning</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p data-translate="footer-copyright">&copy; 2026 Pensiunea Alex. All rights reserved.</p>
+                <p class="footer-location">Timișoara, Romania</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Call Button (Mobile) -->
+    <a href="tel:+40786542002" class="floating-call-btn" title="Call Now">
+        <i class="fas fa-phone"></i>
+    </a>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
